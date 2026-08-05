@@ -1,8 +1,8 @@
-* [ ] riscv-opcodes: https://github.com/riscv/riscv-opcodes/pull/426
-* [x] LLVM:
-  * [x] https://github.com/llvm/llvm-project/pull/209419
-  * [x] https://github.com/llvm/llvm-project/pull/209420
-* [ ] Spike: https://github.com/riscv-software-src/riscv-isa-sim/pull/2355
-* [ ] QEMU: https://github.com/wangpc-pp/qemu/tree/master-zilx
-* [ ] Sail: https://github.com/riscv/sail-riscv/pull/1858
-* [x] UDB: https://github.com/riscv/riscv-unified-db/pull/2250
+* [ ] riscv-opcodes: [Add Zilx indexed integer load instruction encodings](https://github.com/riscv/riscv-opcodes/pull/426), [@wangpc-pp](https://github.com/wangpc-pp)
+* [x] LLVM: 
+  * [x] [[RISCV][MC] Support experimental Zilx extension](https://github.com/llvm/llvm-project/pull/209419), [@wangpc-pp](https://github.com/wangpc-pp)
+  * [x] [[RISCV] Support CodeGen of Zilx extension](https://github.com/llvm/llvm-project/pull/209420), [@wangpc-pp](https://github.com/wangpc-pp)
+* [ ] Spike: [Add Zilx extension](https://github.com/riscv-software-src/riscv-isa-sim/pull/2355), [@wangpc-pp](https://github.com/wangpc-pp)
+* [ ] QEMU: [riscv: Add support for Zilx extension](https://github.com/wangpc-pp/qemu/commit/e240fce7079ff451cca916b8cddceb046a7def1c), [@wangpc-pp](https://github.com/wangpc-pp)
+* [ ] Sail: [Add Zilx indexed integer load extension](https://github.com/riscv/sail-riscv/pull/1858), [@wangpc-pp](https://github.com/wangpc-pp)
+* [x] UDB: [feat(zilx): add Zilx indexed integer load extension](https://github.com/riscv/riscv-unified-db/pull/2250), [@wangpc-pp](https://github.com/wangpc-pp)
