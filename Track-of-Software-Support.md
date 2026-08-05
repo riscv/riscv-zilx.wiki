@@ -5,3 +5,4 @@
 * [ ] Spike: https://github.com/riscv-software-src/riscv-isa-sim/pull/2355
 * [ ] QEMU: https://github.com/wangpc-pp/qemu/tree/master-zilx
 * [ ] Sail: https://github.com/riscv/sail-riscv/pull/1858
+* [x] UDB: https://github.com/riscv/riscv-unified-db/pull/2250
