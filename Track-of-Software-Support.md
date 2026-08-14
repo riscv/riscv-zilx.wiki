@@ -1,6 +1,6 @@
 Below is the list of tracked software support of `Zilx`, CHECKED means it has been merged into upstream.
 
-* [ ] riscv-opcodes: [Add Zilx indexed integer load instruction encodings](https://github.com/riscv/riscv-opcodes/pull/426), [@wangpc-pp](https://github.com/wangpc-pp)
+* [x] riscv-opcodes: [Add Zilx indexed integer load instruction encodings](https://github.com/riscv/riscv-opcodes/pull/426), [@wangpc-pp](https://github.com/wangpc-pp)
 * [x] LLVM:
   * [x] [[RISCV][MC] Support experimental Zilx extension](https://github.com/llvm/llvm-project/pull/209419), [@wangpc-pp](https://github.com/wangpc-pp)
   * [x] [[RISCV] Support CodeGen of Zilx extension](https://github.com/llvm/llvm-project/pull/209420), [@wangpc-pp](https://github.com/wangpc-pp)
