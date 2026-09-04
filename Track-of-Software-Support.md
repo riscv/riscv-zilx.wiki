@@ -11,4 +11,4 @@ Below is the list of tracked software support of `Zilx`, CHECKED means it has be
 * [ ] QEMU: [riscv: Add support for Zilx extension](https://github.com/wangpc-pp/qemu/commit/e240fce7079ff451cca916b8cddceb046a7def1c), [@wangpc-pp](https://github.com/wangpc-pp)
 * [x] Sail: [Add Zilx indexed integer load extension](https://github.com/riscv/sail-riscv/pull/1858), [@wangpc-pp](https://github.com/wangpc-pp)
 * [x] UDB: [feat(zilx): add Zilx indexed integer load extension](https://github.com/riscv/riscv-unified-db/pull/2250), [@wangpc-pp](https://github.com/wangpc-pp)
-* [ ] ACT: TBD
+* [ ] ACT: [Add Zilx indexed integer load tests](https://github.com/riscv/riscv-arch-test/pull/2250), [@wangpc-pp](https://github.com/wangpc-pp)
